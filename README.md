@@ -1,5 +1,7 @@
 # LLM Inference Latency & Cost Benchmark CLI
 
+[![CI](https://github.com/nazaa-arch/llm-inference-benchmark-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/llm-inference-benchmark-cli/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 Zero-dependency Python CLI untuk mengukur **Time-to-First-Token (TTFT)**, **Time-Per-Output-Token (TPOT)**, throughput (`tok/s`), persentil latensi (`p50`/`p95`/`p99`), dan estimasi biaya antar model atau endpoint OpenAI-compatible & Gemini/Ollama.
 
 ## Tujuan
